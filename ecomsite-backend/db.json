@@ -1,0 +1,23 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Computer",
+      "price": 1299,
+      "img" : "https://www.bhphotovideo.com/images/fb/apple_mneh3ll_a_13_macbook_pro_with_1710415.jpg"
+    },
+    {
+      "id": "2",
+      "name": "iPad",
+      "price": 890,
+      "img" : "https://techtoschool.com/cdn/shop/products/iPad10_1728x.jpg?v=1679598628"
+    },
+    {
+      "id": "3",
+      "name": "iPhone",
+      "price": 1199,
+      "img" : "https://www.visible.com/shop/assets/images/shop/iPhone_17_Pro_COS_1.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
